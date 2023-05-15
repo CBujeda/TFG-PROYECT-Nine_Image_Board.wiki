@@ -1,0 +1,7 @@
+# INSTALACIÓN
+
+## DEV
+* Windows
+
+
+## PRODUCCTION
