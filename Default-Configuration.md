@@ -1,4 +1,4 @@
-`
+````
 # CONFIGURATION
 
 #Back Backend 
@@ -24,4 +24,5 @@ MySql_bbdd = ninbooru
 #javaPath=C:\\Program Files\\Eclipse Adoptium\\jdk-11.0.17.8-hotspot\\bin\\java.exe
 javaPath=C:\\Program Files\\Java\\jdk-17\\bin\\java.exe
 #ngPath=C:\\Users\\USUARIO\\AppData\\Roaming\\npm\\ng.cmd
-`
+
+````
