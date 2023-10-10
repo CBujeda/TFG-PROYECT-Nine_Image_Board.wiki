@@ -1,5 +1,0 @@
-## DEV
-* Windows
-
-
-## PRODUCCTION
